@@ -17,12 +17,11 @@
         "musicbrainz_id": "66c662b6-6e2f-4930-8610-912e24c63ed1"
     },
     "Adelitas Way": {
-        "last_album": "Power",
-        "last_album_release_date": "2023-09-16",
-        "last_check": "2026-09-11",
+        "last_album": "Speak My Mind",
+        "last_album_release_date": "2026",
+        "last_check": "2026-05-12",
         "discography_url": "https://en.wikipedia.org/wiki/Adelitas_Way_discography",
-        "musicbrainz_id": "6ae6a016-91d7-46cc-be7d-5e8e5d320c54",
-        "missing": "Speak My Mind"
+        "musicbrainz_id": "6ae6a016-91d7-46cc-be7d-5e8e5d320c54"
     },
     "Aerosmith": {
         "last_album": "Music from Another Dimension!",
@@ -87,12 +86,11 @@
         "musicbrainz_id": "60a23fda-a440-4ab9-a344-7dfdd2ed341a"
     },
     "Amon Amarth": {
-        "last_album": "The Great Heathen Army",
-        "last_album_release_date": "2022-08-05",
-        "last_check": "2026-11-01",
+        "last_album": "The Allfather Awakens",
+        "last_album_release_date": "2026-10-02",
+        "last_check": "2026-12-05",
         "discography_url": "https://en.wikipedia.org/wiki/Amon_Amarth_discography",
-        "musicbrainz_id": "5b687684-ad34-4a9f-b425-0e7aa81fbd38",
-        "missing": "The Allfather Awakens"
+        "musicbrainz_id": "5b687684-ad34-4a9f-b425-0e7aa81fbd38"
     },
     "Angra": {
         "last_album": "Cycles of Pain",
@@ -112,15 +110,14 @@
         "musicbrainz_id": "c30ebe30-514f-4e6d-823a-19adf0225a56"
     },
     "Anthrax": {
-        "last_album": "For All Kings",
-        "last_check": "2026-10-01",
+        "last_album": "Cursum perficio",
+        "last_check": "2026-09-18",
         "last_album_release_date": "2016",
         "discography_url": "https://en.wikipedia.org/wiki/Anthrax_discography",
         "musicbrainz_id": "b616d6f0-ec1f-4c69-8a79-12a97ece7372",
         "exclude": [
             "Crazy Sheep"
-        ],
-        "missing": "Cursum Perficio"
+        ]
     },
     "A Perfect Circle": {
         "last_album": "Eat the Elephant",
