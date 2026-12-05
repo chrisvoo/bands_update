@@ -167,7 +167,9 @@
         "last_album_release_date": "2023",
         "discography_url": "https://en.wikipedia.org/wiki/Ash_discography",
         "musicbrainz_id": "99164692-c02d-407c-81c9-25d338dd21f4",
-        "missing": "1977"
+        "exclude": [
+            "1977"
+        ]
     },
     "Asian dub foundation": {
         "last_album": "Access Denied",
@@ -448,12 +450,11 @@
         "musicbrainz_id": "ccda046a-2674-4f7d-97e6-f23d6c156432"
     },
     "Dead Poet Society": {
-        "last_album": "FISSION",
-        "last_check": "2026-11-01",
-        "last_album_release_date": "2024",
+        "last_album": "Monarch",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-10-02",
         "discography_url": "https://en.wikipedia.org/wiki/Dead_Poet_Society#Albums",
-        "musicbrainz_id": "435bcadf-2278-4492-a2d3-f7f0ce09badb",
-        "missing": "Monarch"
+        "musicbrainz_id": "435bcadf-2278-4492-a2d3-f7f0ce09badb"
     },
     "Deep purple": {
         "last_album": "SPLAT!",
@@ -474,8 +475,7 @@
         "last_check": "2026-10-01",
         "last_album_release_date": "2025",
         "discography_url": "https://en.wikipedia.org/wiki/Deftones_discography",
-        "musicbrainz_id": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
-        "missing": "Eros"
+        "musicbrainz_id": "7527f6c2-d762-4b88-b5e2-9244f1e34c46"
     },
     "Depeche Mode": {
         "last_album": "Memento Mori",
@@ -569,12 +569,11 @@
         "musicbrainz_id": "34ed5c5f-24ca-4034-b9f7-1fa8e476d9be"
     },
     "Eels": {
-        "last_album": "EELS TIME!",
-        "last_check": "2026-11-01",
-        "last_album_release_date": "2024",
+        "last_album": "Cookie Happened",
+        "last_check": "2026-10-05",
+        "last_album_release_date": "2026-10-16",
         "discography_url": "https://en.wikipedia.org/wiki/Eels_discography",
-        "musicbrainz_id": "14387b0f-765c-4852-852f-135335790466",
-        "missing": "Cookie Happened"
+        "musicbrainz_id": "14387b0f-765c-4852-852f-135335790466"
     },
     "Elisa": {
         "last_album": "Ritorno al futuro / Back to the Future",
@@ -637,12 +636,11 @@
         "musicbrainz_id": "618b6900-0618-4f1e-b835-bccb17f84294"
     },
     "Evanescence": {
-        "last_album": "The Bitter Truth",
-        "last_check": "2026-09-11",
-        "last_album_release_date": "2021",
+        "last_album": "Sanctuary",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-06-05",
         "discography_url": "https://en.wikipedia.org/wiki/Evanescence_discography",
-        "musicbrainz_id": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
-        "missing": "Sanctuary"
+        "musicbrainz_id": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9"
     },
     "Eye of the enemy": {
         "last_album": "Titan",
@@ -680,12 +678,11 @@
         "musicbrainz_id": "4d884695-d088-40d7-92e7-1f48470bb9fa"
     },
     "Five Finger Death Punch": {
-        "last_album": "AfterLife",
-        "last_check": "2026-09-11",
-        "last_album_release_date": "2022",
+        "last_album": "Legacy",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-07-31",
         "discography_url": "https://en.wikipedia.org/wiki/Five_Finger_Death_Punch_discography",
-        "musicbrainz_id": "7e8571b1-7c5a-4739-bc51-73d422ee9d74",
-        "missing": "Legacy"
+        "musicbrainz_id": "7e8571b1-7c5a-4739-bc51-73d422ee9d74"
     },
     "Florence + the Machine": {
         "last_album": "Everybody Scream",
@@ -707,7 +704,9 @@
         "last_album_release_date": "2025",
         "discography_url": "https://en.wikipedia.org/wiki/Franz_Ferdinand_discography",
         "musicbrainz_id": "aa7a2827-f74b-473c-bd79-03d065835cf7",
-        "missing": "The Human Fear Demos"
+        "exclude": [
+            "The Human Fear Demos"
+        ]
     },
     "Galderia": {
         "last_album": "Endless Horizon",
@@ -731,12 +730,11 @@
         "musicbrainz_id": "2bcf2e02-5bc3-4c76-bf76-41126cb11444"
     },
     "Gloryhammer": {
-        "last_album": "Return to the Kingdom of Fife",
-        "last_check": "2026-11-01",
-        "last_album_release_date": "2023",
+        "last_album": "Space 1993: Wrath of Kor-Virliath",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-10-16",
         "discography_url": "https://en.wikipedia.org/wiki/Gloryhammer#Discography",
-        "musicbrainz_id": "85997032-ff48-4383-b86a-a920d4230a0b",
-        "missing": "Space 1993: Wrath of Kor-Virliath"
+        "musicbrainz_id": "85997032-ff48-4383-b86a-a920d4230a0b"
     },
     "Gojira": {
         "last_album": "Fortitude",
@@ -753,20 +751,18 @@
         "musicbrainz_id": "084308bd-1654-436f-ba03-df6697104e19"
     },
     "Greta Van Fleet": {
-        "last_album": "Starcatcher",
-        "last_check": "2026-11-01",
-        "last_album_release_date": "2023",
+        "last_album": "Palace for the People",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-10-09",
         "discography_url": "https://en.wikipedia.org/wiki/Greta_Van_Fleet_discography",
-        "musicbrainz_id": "0be22557-d8c7-4706-a531-625c4c570162",
-        "missing": "Palace for the People"
+        "musicbrainz_id": "0be22557-d8c7-4706-a531-625c4c570162"
     },
     "Guns N' Roses": {
         "last_album": "Chinese Democracy",
         "last_check": "2026-10-01",
         "last_album_release_date": "2008",
         "discography_url": "https://en.wikipedia.org/wiki/Guns_N%27_Roses_discography",
-        "musicbrainz_id": "eeb1195b-f213-4ce1-b28c-8565211f8e43",
-        "missing": "The Great Lost Album"
+        "musicbrainz_id": "eeb1195b-f213-4ce1-b28c-8565211f8e43"
     },
     "Haken": {
         "last_album": "Fauna",
@@ -790,12 +786,11 @@
         "musicbrainz_id": "680d9f43-3287-4f16-a9ab-b5904746f745"
     },
     "Her Last Sight": {
-        "last_album": "SEASONS // SUMMER",
-        "last_check": "2026-09-11",
-        "last_album_release_date": "2025",
+        "last_album": "SEASONS // SPRING",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-08-28",
         "discography_url": "",
-        "musicbrainz_id": "660dcecc-b371-428f-b639-db202d6ab54a",
-        "missing": "SEASONS // SPRING"
+        "musicbrainz_id": "660dcecc-b371-428f-b639-db202d6ab54a"
     },
     "Iggy Pop": {
         "last_album": "Every Loser",
@@ -803,7 +798,9 @@
         "last_album_release_date": "2023",
         "discography_url": "https://en.wikipedia.org/wiki/Iggy_Pop_discography",
         "musicbrainz_id": "f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
-        "missing": "Theatre of Cruelty (live at the Whisky a Go Go, 8901 Sunset Blvd at Clark, West Hollywood, CA. 1973)"
+        "exclude": [
+            "Theatre of Cruelty (live at the Whisky a Go Go, 8901 Sunset Blvd at Clark, West Hollywood, CA. 1973)"
+        ]
     },
     "Imelda May": {
         "last_album": "11 Past the Hour",
@@ -823,12 +820,11 @@
         ]
     },
     "Ironsavior": {
-        "last_album": "Awesome Anthems of the Galaxy",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2026",
+        "last_album": "Deathbringer",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-11-13",
         "discography_url": "https://en.wikipedia.org/wiki/Iron_Savior#Discography",
-        "musicbrainz_id": "56806de5-eeed-4081-9475-d585dc049081",
-        "missing": "Deathbringer"
+        "musicbrainz_id": "56806de5-eeed-4081-9475-d585dc049081"
     },
     "Jack Johnson": {
         "last_album": "In Between Dub",
@@ -852,15 +848,14 @@
         "musicbrainz_id": "51b37017-859c-465e-8810-2d2dd41a401e"
     },
     "Jovanotti": {
-        "last_album": "Il corpo umano, Vol. 1",
+        "last_album":"NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
         "last_check": "2026-09-11",
         "last_album_release_date": "2025",
         "discography_url": "https://en.wikipedia.org/wiki/Jovanotti_discography",
         "musicbrainz_id": "373b3663-ecc3-40c4-9241-838ae8ca34d0",
         "exclude": [
             "Occhi a cuore - (Re) mix tape"
-        ],
-        "missing": "NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)"
+        ]
     },
     "Judas Priest": {
         "last_album": "Invincible Shield",
@@ -905,12 +900,11 @@
         "musicbrainz_id": "cf0f4547-ffbd-4011-98ad-0bec9ba022db"
     },
     "Kings of Leon": {
-        "last_album": "Can We Please Have Fun",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2024",
+        "last_album": "O My Beloved",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-11-06",
         "discography_url": "https://en.wikipedia.org/wiki/Kings_of_Leon_discography",
-        "musicbrainz_id": "6ffb8ea9-2370-44d8-b678-e9237bbd347b",
-        "missing": "O My Beloved"
+        "musicbrainz_id": "6ffb8ea9-2370-44d8-b678-e9237bbd347b"
     },
     "Korn": {
         "last_album": "Requiem",
@@ -1103,12 +1097,11 @@
         "musicbrainz_id": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab"
     },
     "Ministry": {
-        "last_album": "The Squirrely Years Revisited",
-        "last_check": "2026-10-01",
-        "last_album_release_date": "2025",
+        "last_album": "Hate to Go - Take Out or Delivery",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-10-30",
         "discography_url": "https://en.wikipedia.org/wiki/Ministry_discography",
-        "musicbrainz_id": "13df2a46-f72f-40e7-aa63-26fcf62c7048",
-        "missing": "Hate to Go - Take Out or Delivery"
+        "musicbrainz_id": "13df2a46-f72f-40e7-aa63-26fcf62c7048"
     },
     "Moby": {
         "last_album": "Future Quiet",
@@ -1135,12 +1128,11 @@
         "musicbrainz_id": "a0955511-1324-4e9b-834f-e1e140502850"
     },
     "Moonspell": {
-        "last_album": "Hermitage",
-        "last_check": "2026-09-11",
-        "last_album_release_date": "2021",
+        "last_album": "Far From God",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-11-03",
         "discography_url": "https://en.wikipedia.org/wiki/Moonspell#Studio_albums",
-        "musicbrainz_id": "386b19c6-a3d2-414a-bef2-c178572b1cbe",
-        "missing": "Far From God"
+        "musicbrainz_id": "386b19c6-a3d2-414a-bef2-c178572b1cbe"
     },
     "Morcheeba": {
         "last_album": "Escape the Chaos",
@@ -1196,16 +1188,15 @@
         "musicbrainz_id": "00a9f935-ba93-4fc8-a33a-993abe9c936b"
     },
     "Nine Inch Nails": {
-        "last_album": "Ghosts VI: Locusts",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2020",
+        "last_album": "Nine Inch Noize",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-04-17",
         "discography_url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails_discography",
         "musicbrainz_id": "b7ffd2af-418f-4be2-bdd1-22f8b48613da",
         "exclude": [
             "Ghosts V: Together",
             "Slate"
-        ],
-        "missing": "Nine Inch Noize"
+        ]
     },
     "Norah Jones": {
         "last_album": "Visions",
@@ -1215,12 +1206,11 @@
         "musicbrainz_id": "985c709c-7771-4de3-9024-7bda29ebe3f9"
     },
     "Nothing But Thieves": {
-        "last_album": "Dead Club City",
-        "last_check": "2026-10-01",
-        "last_album_release_date": "2023",
+        "last_album": "Stray Dogs",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-09-25",
         "discography_url": "https://en.wikipedia.org/wiki/Nothing_but_Thieves#Studio_albums",
-        "musicbrainz_id": "7e2e4e3a-4e85-4d5a-b78e-5e4afd467a3e",
-        "missing": "Stray Dogs"
+        "musicbrainz_id": "7e2e4e3a-4e85-4d5a-b78e-5e4afd467a3e"
     },
     "Liam Gallagher": {
         "last_album": "Liam Gallagher John Squire",
@@ -1323,12 +1313,11 @@
         "musicbrainz_id": "5c210861-2ce2-4be3-9307-bbcfc361cc01"
     },
     "Periphery": {
-        "last_album": "Periphery V: Djent Is Not a Genre",
-        "last_check": "2026-09-11",
-        "last_album_release_date": "2023",
+        "last_album": "A Pale White Dot",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-05-15",
         "discography_url": "https://en.wikipedia.org/wiki/Periphery_(band)#Studio_albums",
-        "musicbrainz_id": "a0cef17a-4574-44f4-9f97-fd068615dac6",
-        "missing": "A Pale White Dot"
+        "musicbrainz_id": "a0cef17a-4574-44f4-9f97-fd068615dac6"
     },
     "Peter Fox": {
         "last_album": "Love Songs",
@@ -1339,11 +1328,13 @@
     },
     "Peter Gabriel": {
         "last_album": "I/O",
-        "last_check": "2026-12-02",
+        "last_check": "2026-12-05",
         "last_album_release_date": "2023",
         "discography_url": "https://en.wikipedia.org/wiki/Peter_Gabriel_discography",
         "musicbrainz_id": "8e66ea2b-b57b-47d9-8df0-df4630aeb8e5",
-        "missing": "o\\i"
+        "exclude": [
+            "o\\i"
+        ]
     },
     "PFM": {
         "last_album": "I Dreamed of Electric Sheep – Ho sognato pecore elettriche",
@@ -1367,9 +1358,9 @@
         "musicbrainz_id": "b6b2bb8d-54a9-491f-9607-7b546023b433"
     },
     "PJ Harvey": {
-        "last_album": "I Inside the Old Year Dying",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2023",
+        "last_album": "Doom and the Dooms",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-10-16",
         "discography_url": "https://en.wikipedia.org/wiki/PJ_Harvey_discography",
         "musicbrainz_id": "e795e03d-b5d5-4a5f-834d-162cfb308a2c",
         "missing": "Doom and the Dooms"
@@ -1423,12 +1414,11 @@
         "musicbrainz_id": "32567eb3-aeca-467f-8b89-a69b11fcb781"
     },
     "Queens of the Stone Age": {
-        "last_album": "In Times New Roman…",
-        "last_check": "2026-11-01",
-        "last_album_release_date": "2023",
+        "last_album": "Perfecth",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-10-30",
         "discography_url": "https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age_discography",
-        "musicbrainz_id": "7dc8f5bd-9d0b-4087-9f73-dc164950bbd8",
-        "missing": "Perfecth"
+        "musicbrainz_id": "7dc8f5bd-9d0b-4087-9f73-dc164950bbd8"
     },
     "Queensrÿche": {
         "last_album": "Digital Noise Alliance",
@@ -1511,12 +1501,11 @@
         "musicbrainz_id": "c995a379-60b9-404b-bd97-a7e2de0751d3"
     },
     "Royal blood": {
-        "last_album": "Back to the Water Below",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2023",
+        "last_album": "Dead Company",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-11-06",
         "discography_url": "https://en.wikipedia.org/wiki/Royal_Blood_(band)",
-        "musicbrainz_id": "aa62b28e-b6d4-4086-91d4-e5fac1ed56f3",
-        "missing": "Dead Company"
+        "musicbrainz_id": "aa62b28e-b6d4-4086-91d4-e5fac1ed56f3"
     },
     "Sabaton": {
         "last_album": "Legends",
@@ -1663,20 +1652,18 @@
         "musicbrainz_id": "0bfba3d3-6a04-4779-bb0a-df07df5b0558"
     },
     "Steve Vai": {
-        "last_album": "Vai/Gash",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2023",
+        "last_album": "SatchVai: The Sea of Emotion",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-11-06",
         "discography_url": "https://en.wikipedia.org/wiki/Steve_Vai_discography",
-        "musicbrainz_id": "5e7ccd92-6277-451a-aab9-1efd587c50f3",
-        "missing": "SatchVai: The Sea of Emotion"
+        "musicbrainz_id": "5e7ccd92-6277-451a-aab9-1efd587c50f3"
     },
     "Sting": {
-        "last_album": "All We Get Is Life",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2024",
+        "last_album": "Seven Tears",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-11-27",
         "discography_url": "https://en.wikipedia.org/wiki/Sting_discography",
-        "musicbrainz_id": "7944ed53-2a58-4035-9b93-140a71e41c34",
-        "missing": "Seven Tears"
+        "musicbrainz_id": "7944ed53-2a58-4035-9b93-140a71e41c34"
     },
     "Stone Temple Pilots": {
         "last_album": "Perdida",
@@ -1823,8 +1810,7 @@
         "last_check": "2026-10-01",
         "last_album_release_date": "2019",
         "discography_url": "https://en.wikipedia.org/wiki/The_Who_discography",
-        "musicbrainz_id": "9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa",
-        "missing": "Who’s Next"
+        "musicbrainz_id": "9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa"
     },
     "Three Days Grace": {
         "last_album": "Alienation",
@@ -1855,21 +1841,20 @@
     },
     "Trans-Siberian Orchestra": {
         "last_album": "Letters from the Labyrinth",
-        "last_check": "2026-12-02",
+        "last_check": "2026-12-05",
         "last_album_release_date": "2015",
         "discography_url": "https://en.wikipedia.org/wiki/Trans-Siberian_Orchestra_discography",
         "musicbrainz_id": "d2b83114-af3e-4397-b570-10d81f1dd650"
     },
     "U2": {
-        "last_album": "Songs of Surrender",
+        "last_album": "Carnaval de Luz",
         "last_check": "2026-12-02",
-        "last_album_release_date": "2023",
+        "last_album_release_date": "2026-11-12",
         "discography_url": "https://en.wikipedia.org/wiki/U2_discography",
         "musicbrainz_id": "a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
         "exclude": [
             "We Will Follow"
-        ],
-        "missing": "Carnaval de Luz"
+        ]
     },
     "Vinicio Capossela": {
         "last_album": "Sciusten feste n.1965",
@@ -1917,11 +1902,10 @@
         "musicbrainz_id": "f0c8f75f-8736-4b1d-b312-9349fcff321d"
     },
     "Yngwie Malmsteen": {
-        "last_album": "Parabellum",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2021",
+        "last_album": "Hell or High Water",
+        "last_check": "2026-12-05",
+        "last_album_release_date": "2026-11-13",
         "discography_url": "https://en.wikipedia.org/wiki/Yngwie_Malmsteen#Studio_albums_2",
-        "musicbrainz_id": "8fa5d80d-37e8-4133-9d5c-6bad446c63f0",
-        "missing": "Hell or High Water"
+        "musicbrainz_id": "8fa5d80d-37e8-4133-9d5c-6bad446c63f0"
     }
 }
