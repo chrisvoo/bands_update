@@ -4,7 +4,7 @@
  */
 
 export function parseArgs(argv) {
-    return { force: argv.includes('--force') };
+    return { force: argv.includes('--force'), check: argv.includes('--check') };
 }
 
 /** Normalizes "YYYY" year-only strings to "YYYY-01-01". Full dates pass through. */
@@ -121,13 +121,13 @@ export function computeBandUpdate(band, latestAlbum, today, force) {
         excludeLower.includes(latestAlbum.title.toLowerCase());
 
     if (titleMatch) {
-        if (missing) unset.push('missing');
+        if (missing) unset.push('missing', 'missing_release_date');
         return { action: 'update_check', set: { last_check: today }, unset };
     }
 
     return {
         action: 'set_missing',
-        set: { missing: latestAlbum.title, last_check: today },
+        set: { missing: latestAlbum.title, missing_release_date: releaseDate, last_check: today },
         unset,
     };
 }

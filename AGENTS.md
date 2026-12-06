@@ -22,6 +22,7 @@ or `node index.mjs --force`.
 ```bash
 node index.mjs            # normal run — skips bands checked today
 node index.mjs --force    # re-check every band regardless of last_check
+node index.mjs --check    # only validate checks.json (valid JSON, no duplicates); no API calls, no writes
 npm test                  # run the test suite (node --test, Node 22+)
 ```
 
@@ -94,6 +95,7 @@ completes (using a `fatalError` flag, not a throw inside finally).
     "discography_url": "<URL>",            // informational only
     "exclude": ["Title to ignore"],        // optional: titles MB returns that we skip
     "missing": "New Album Title",          // set when MB has a newer album than last_album
+    "missing_release_date": "YYYY-MM-DD",  // release date of `missing`, shown in the generated page
     "upcoming": {                          // set when MB album has a future release date
       "album_name": "Title",
       "release_date": "YYYY-MM-DD"

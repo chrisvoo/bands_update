@@ -11,13 +11,19 @@ import {
 
 describe('parseArgs', () => {
     it('returns force: false when --force absent', () => {
-        assert.deepEqual(parseArgs(['node', 'index.mjs']), { force: false });
+        assert.deepEqual(parseArgs(['node', 'index.mjs']), { force: false, check: false });
     });
     it('returns force: true when --force present', () => {
-        assert.deepEqual(parseArgs(['node', 'index.mjs', '--force']), { force: true });
+        assert.deepEqual(parseArgs(['node', 'index.mjs', '--force']), { force: true, check: false });
     });
     it('ignores unknown flags', () => {
-        assert.deepEqual(parseArgs(['node', 'index.mjs', '--verbose']), { force: false });
+        assert.deepEqual(parseArgs(['node', 'index.mjs', '--verbose']), { force: false, check: false });
+    });
+});
+
+describe('parseArgs --check', () => {
+    it('returns check: true when --check present', () => {
+        assert.deepEqual(parseArgs(['node', 'index.mjs', '--check']), { force: false, check: true });
     });
 });
 
@@ -235,6 +241,7 @@ describe('computeBandUpdate — post-fetch decisions', () => {
         const { action, set } = computeBandUpdate(band, makeAlbum('New Album', PAST), TODAY, false);
         assert.equal(action, 'set_missing');
         assert.equal(set.missing, 'New Album');
+        assert.equal(set.missing_release_date, PAST);
         assert.equal(set.last_check, TODAY);
     });
 
@@ -243,6 +250,7 @@ describe('computeBandUpdate — post-fetch decisions', () => {
         const { action, unset } = computeBandUpdate(band, makeAlbum('Same Album', PAST), TODAY, false);
         assert.equal(action, 'update_check');
         assert.ok(unset.includes('missing'));
+        assert.ok(unset.includes('missing_release_date'));
     });
 
     it('clears upcoming field when MB album is now released', () => {

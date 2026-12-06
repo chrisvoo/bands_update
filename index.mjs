@@ -47,7 +47,7 @@ function buildSummary(results, elapsedMs) {
 }
 
 (async () => {
-    const { force } = parseArgs(process.argv);
+    const { force, check } = parseArgs(process.argv);
     const startTime = Date.now();
 
     let bands;
@@ -69,6 +69,11 @@ function buildSummary(results, elapsedMs) {
             console.error(`  ${field}: "${value}"\n    → ${names.join(', ')}`);
         }
         process.exit(1);
+    }
+
+    if (check) {
+        console.log(`checks.json OK: valid JSON, ${Object.keys(bands).length} bands, no duplicates.`);
+        return;
     }
 
     await writeFile(SUMMARY_FILE, '', 'utf8').catch(() => {});
@@ -102,7 +107,7 @@ function buildSummary(results, elapsedMs) {
                     bandName,
                     action: 'report_missing',
                     album: band.missing,
-                    releaseDate: band.last_album_release_date,
+                    releaseDate: band.missing_release_date,
                 });
                 continue;
             }
