@@ -38,6 +38,9 @@ At the end it will be printed a summary of the new albums found and the [checks.
 If the scripts aborts for too many consecutive network errors, then the [checks.json](checks.json) file will be updated the same
 and then the script will exit.
 
+To only validate `checks.json` (valid JSON, no duplicate `musicbrainz_id` or `discography_url`), run
+`node index.mjs --check`. It makes no API calls and writes nothing. It exits with code 1 on failure.
+
 ### JSON schema
 
 `checks.json` is validated against [`checks.schema.json`](checks.schema.json)
@@ -56,6 +59,7 @@ Optional fields set by the script:
 | Field | Type | Description |
 |-------|------|-------------|
 | `missing` | string | Newer album title detected by MB |
+| `missing_release_date` | string | Release date of `missing`, shown in the generated page |
 | `upcoming` | object or `true` | `{ album_name, release_date }` for future releases |
 | `exclude` | string[] | Album titles to ignore (e.g. mis-tagged compilations) |
 
