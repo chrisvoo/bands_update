@@ -847,6 +847,16 @@
         "discography_url": "https://en.wikipedia.org/wiki/Jinjer#Discography",
         "musicbrainz_id": "51b37017-859c-465e-8810-2d2dd41a401e"
     },
+    "Joe Satriani": {
+        "last_album": "The Elephants of Mars",
+        "last_check": "2026-12-08",
+        "last_album_release_date": "2022",
+        "discography_url": "https://en.wikipedia.org/wiki/Joe_Satriani_discography",
+        "musicbrainz_id": "29762c82-bb92-4acd-b1fb-09cc4da250d2",
+        "exclude": [
+            "SatchVai: The Sea of Emotion"
+        ]
+    },
     "Jovanotti": {
         "last_album":"NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
         "last_check": "2026-09-11",
