@@ -307,8 +307,9 @@
         "last_album_release_date": "2022",
         "discography_url": "https://en.wikipedia.org/wiki/Bruce_Springsteen_discography",
         "musicbrainz_id": "70248960-cb53-4ea4-943a-edb18f7d336f",
-        "missing": "Live From Asbury Park 2024",
-        "missing_release_date": "2026-05-29"
+        "exclude": [
+            "Live From Asbury Park 2024"
+        ]
     },
     "Bury Tomorrow": {
         "last_album": "Will You Haunt Me, With That Same Patience",
@@ -337,8 +338,9 @@
         "last_album_release_date": "2025",
         "discography_url": "https://it.wikipedia.org/wiki/Discografia_di_Caparezza",
         "musicbrainz_id": "82462e70-bc00-43ba-8d96-734efa6e72ac",
-        "missing": "Orbit Orbit (Instrumental)",
-        "missing_release_date": "2026-12-05"
+        "exclude":[
+            "Orbit Orbit (Instrumental)"
+        ]
     },
     "Cavalera Conspiracy": {
         "last_album": "Schizophrenia",
@@ -417,8 +419,9 @@
         "last_album_release_date": "2016",
         "discography_url": "https://it.wikipedia.org/wiki/Discografia_di_Paolo_Conte",
         "musicbrainz_id": "777bfd31-0c54-49b9-b057-c1fa742cdcf1",
-        "missing": "Paolo Conte Alla Scala - il Maestro è nell'anima (Live)",
-        "missing_release_date": "2024-05-08"
+        "exclude": [
+            "Paolo Conte Alla Scala - il Maestro è nell'anima (Live)"
+        ]
     },
     "Cradle of Filth": {
         "last_album": "The Screaming of the Valkyries",
@@ -482,8 +485,9 @@
         "last_album_release_date": "2025",
         "discography_url": "https://en.wikipedia.org/wiki/Deftones_discography",
         "musicbrainz_id": "7527f6c2-d762-4b88-b5e2-9244f1e34c46",
-        "missing": "Eros",
-        "missing_release_date": "2026-06-22"
+        "exclude": [
+            "Eros"
+        ]
     },
     "Depeche Mode": {
         "last_album": "Memento Mori",
@@ -584,12 +588,11 @@
         "musicbrainz_id": "14387b0f-765c-4852-852f-135335790466"
     },
     "Elisa": {
-        "last_album": "Ritorno al futuro / Back to the Future",
-        "last_check": "2026-12-02",
-        "last_album_release_date": "2022",
+        "last_album": "Kintsugi",
+        "last_check": "2026-12-26",
+        "last_album_release_date": "2026-11-26",
         "discography_url": "https://it.wikipedia.org/wiki/Discografia_di_Elisa",
-        "musicbrainz_id": "8d173bdf-c83e-42d7-8355-c8d6f0d10c0e",
-        "missing": "Kintsugi"
+        "musicbrainz_id": "8d173bdf-c83e-42d7-8355-c8d6f0d10c0e"
     },
     "Elton John": {
         "last_album": "Who Believes in Angels?",
@@ -771,8 +774,9 @@
         "last_album_release_date": "2008",
         "discography_url": "https://en.wikipedia.org/wiki/Guns_N%27_Roses_discography",
         "musicbrainz_id": "eeb1195b-f213-4ce1-b28c-8565211f8e43",
-        "missing": "The Great Lost Album",
-        "missing_release_date": "2024-01-01"
+        "exclude": [
+            "The Great Lost Album"
+        ]
     },
     "Haken": {
         "last_album": "Fauna",
@@ -1387,7 +1391,9 @@
         "last_album_release_date": "2026-10-16",
         "discography_url": "https://en.wikipedia.org/wiki/PJ_Harvey_discography",
         "musicbrainz_id": "e795e03d-b5d5-4a5f-834d-162cfb308a2c",
-        "missing": "Doom and the Dooms"
+        "exclude": [
+            "Doom and the Dooms"
+        ]
     },
     "Placebo": {
         "last_album": "Never Let Me Go",
@@ -1676,13 +1682,11 @@
         "musicbrainz_id": "0bfba3d3-6a04-4779-bb0a-df07df5b0558"
     },
     "Steve Vai": {
-        "last_album": "SatchVai: The Sea of Emotion",
+        "last_album": "Vai/Gash",
         "last_check": "2026-12-26",
-        "last_album_release_date": "2026-11-06",
+        "last_album_release_date": "2023-01-27",
         "discography_url": "https://en.wikipedia.org/wiki/Steve_Vai_discography",
-        "musicbrainz_id": "5e7ccd92-6277-451a-aab9-1efd587c50f3",
-        "missing": "Vai/Gash",
-        "missing_release_date": "2023-01-25"
+        "musicbrainz_id": "5e7ccd92-6277-451a-aab9-1efd587c50f3"
     },
     "Sting": {
         "last_album": "Seven Tears",
@@ -1837,8 +1841,9 @@
         "last_album_release_date": "2019",
         "discography_url": "https://en.wikipedia.org/wiki/The_Who_discography",
         "musicbrainz_id": "9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa",
-        "missing": "Who’s Next",
-        "missing_release_date": "2023-09-13"
+        "exclude": [
+            "Who’s Next"
+        ]
     },
     "Three Days Grace": {
         "last_album": "Alienation",
